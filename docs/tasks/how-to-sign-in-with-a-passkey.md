@@ -1,3 +1,10 @@
+---
+type: task
+subject: passkeys
+audience: end-user
+product: securepath-4.2
+---
+
 # How to Sign In with a Passkey
 
 ## Summary
