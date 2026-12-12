@@ -1,10 +1,3 @@
----
-type: task
-subject: passkeys
-audience: end-user
-product: securepath-4.2
----
-
 # How to Enroll a Passkey
 
 ## Summary

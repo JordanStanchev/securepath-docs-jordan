@@ -1,10 +1,3 @@
----
-type: reference
-subject: passkeys
-audience: end-user
-product: securepath-4.2
----
-
 # Passkey Error Codes
 
 ## Summary
