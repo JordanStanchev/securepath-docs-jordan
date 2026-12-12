@@ -1,6 +1,8 @@
 ---
 type: qa
 subject: passkeys
+audience: end-user
+product: securepath-4.2
 ---
 
 # Does Passkey Sign-In Work Without an Internet Connection?
